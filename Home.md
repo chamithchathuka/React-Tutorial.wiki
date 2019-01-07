@@ -22,4 +22,7 @@
         
     
 `}`
+
+
+
 `render(<SkiDaysCounter total={skiData.total} power={skiData.power} backCountry={skiData.backCountry} goal={skiData.goal}/>, document.getElementById('root'));`
